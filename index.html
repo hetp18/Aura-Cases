@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aura-Cases</title>
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body {
+      font-family: Arial, sans-serif;
+      background-color: rgb(43, 51, 67);
+      color: rgb(9, 6, 13);
+      line-height: 1.6;
+    } 
+
+    header {
+      background-color: rgba(24, 34, 48, 0.156);
+      color: rgba(228, 250, 30, 0.91);
+      padding: 15px 50px;
+      font-size: x-large;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 24px;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      color: rgb(255, 255, 255);
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: bold;
+    }
+
+    nav a:hover {text-decoration: underline;}
+
+    .head {
+      background-color: rgba(74, 72, 76, 0.936);
+      height: 500px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(35, 222, 255, 0.929);
+      text-align: center;
+      position: relative;
+    }
+
+    
+
+    .head-content {
+      position: relative;
+      
+      max-width: 700px;
+    }
+
+    .head h2 {
+      font-size: 40px;
+      margin-bottom: 15px;
+    }
+
+    .head p {
+      font-size: 18px;
+      margin-bottom: 25px;
+    }
+
+    .head a {
+      background-color: rgb(255, 102, 0);
+      color: rgb(255, 255, 255);
+      padding: 10px 25px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .head a:hover {
+      background-color: rgb(233, 93, 0);
+    }
+
+    .section {
+      padding: 60px 50px;
+    }
+
+    .section h3 {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 30px;
+      color: rgb(255, 197, 223);
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .product {
+      background-color: rgb(255, 255, 255);
+      border: 1px solid rgb(221, 221, 221);
+      border-radius: 8px;
+      text-align: center;
+      padding: 20px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .product:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .product img {
+      max-width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 5px;
+      margin-bottom: 10px;
+    }
+
+    .product h4 {
+      font-size: 18px;
+      margin-bottom: 5px;
+    }
+
+    .product p {
+      color: rgb(119, 119, 119);
+      margin-bottom: 10px;
+    }
+
+    .product a {
+      display: inline-block;
+      background-color: rgb(31, 41, 55);
+      color: rgb(255, 255, 255);
+      padding: 8px 15px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .product a:hover {background-color: rgb(47, 54, 67);}
+
+    .about {
+      background-color: rgb(255, 255, 255);
+      border-top: 1px solid rgb(238, 238, 238);
+      border-bottom: 1px solid rgb(238, 238, 238);
+      padding: 60px 50px;
+      text-align: center;
+      font-size: 24px;
+    }
+
+    .about p {
+      max-width: 800px;
+      margin: 0 auto;
+      color: rgb(85, 85, 85);
+      font-size: 16px;
+    }
+
+    .testimonials {
+      background-color: rgb(243, 244, 246);
+      padding: 60px 50px;
+    }
+
+    .testimonial {
+      max-width: 600px;
+      margin: 20px auto;
+      background-color: rgb(255, 255, 255);
+      padding: 20px;
+      border-radius: 6px;
+      border-left: 5px solid rgb(255, 102, 0);
+    }
+
+    footer {
+      background-color: rgb(31, 41, 55);
+      color: rgb(255, 255, 255);
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+
+    @media (max-width:768px){
+      header {flex-direction: column; align-items: flex-start;}
+      nav {margin-top: 10px;}
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Aura Cases </h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="head" id="home">
+    <div class="head-content">
+      <h2>Dress Your Phone... Define Your Style...</h2>
+      <p>Express yourself with stylish, durable phone cases that perfectly blend protection and personality..</p>
+      <a href="#products">Explore Collection</a>
+    </div>
+  </section>
+
+  <section id="products" class="section">
+    <h3>Our Top Collections</h3>
+    <div class="products" style="margin-bottom: 20px;">
+      <div class="product">
+        <img src="https://flexcases.co.in/cdn/shop/files/710-slik-case.png?v=1757541661&width=246" alt="Spiderman case">
+        <h4>The Amazing Spiderman Phone Case<br>(Limited Edition)</h4>
+        <p>₹249</p>
+        <a href="form.html">Order Now</a>
+      </div>
+      <div class="product">
+        <img src="https://flexcases.co.in/cdn/shop/files/756-slik-case.png?v=1757631245&width=246" alt="prtty case">
+        <h4>Summer I Turned Pretty Collage Phone Case.<br>(For Genz)</h4>
+        <p>₹499</p>
+        <a href="form.html">Order Now</a>
+      </div>
+      <div class="product">
+        <img src="https://flexcases.co.in/cdn/shop/files/314-slikcase.jpg?v=1727471733&width=600" alt="Mustang case">
+        <h4>We Just Pray For Cars Phone Case | One.<br>(Mustang for a reason)</h4>
+        <p>₹300</p>
+        <a href="form.html">Order Now</a>
+      </div>
+
+    </div>
+    <div class="products">
+      <div class="product">
+        <img src="https://paragonfootwear.com/cdn/shop/products/K1017G_BLK_PT1.jpg?v=1756713448&width=1920" alt="Casual Shoe">
+        <h4>Casual Comfort<br>(Paragon K1017G)</h4>
+        <p>₹2,499</p>
+        <a href="form.html">Order Now</a>
+      </div>
+      <div class="product">
+        <img src="https://flexcases.co.in/cdn/shop/files/638-slik-case.png?v=1757335738&width=600" alt="porche Shoe">
+        <h4>Get Porsche or Die Phone Case.
+ <br>(Porsche Edition)</h4>
+        <p>₹399</p>
+        <a href="form.html">Order Now</a>
+      </div>
+      <div class="product">
+         <img src="https://flexcases.co.in/cdn/shop/files/91-slik-case.png?v=1719234269&width=990" alt="Naruto case">
+         <h4>Naruto Phone Case</h4>
+        <p>₹249</p>
+        <a href="form.html">Order Now</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <h3>About The ourselves</h3><br>
+    <p>Is to empower you to uplifting  your  aura and unique style by offering innovative phone cases that not only protect your device but blend style, durability, and personal flair. We strive to provide superior quality and design, ensuring every customer finds the perfect case.</p>
+  </section>
+
+  <section class="testimonials" id="contact">
+    <h3>Customer Testimonials</h3>
+    <div class="testimonial">
+      <p>"“Absolutely love my new case! The design is so chic and the quality feels premium. It’s stylish yet gives great protection — totally worth it!” — <strong>S. Saswant</strong></p>
+    </div>
+    <div class="testimonial">
+      <p>"“The case fits perfectly and feels super comfortable to hold. I’ve dropped my phone twice already — not a single scratch! Highly recommend!” — <strong>Arjun. M</strong></p>
+    </div>
+
+
+     <div class="testimonial">
+      <p> “Beautiful colors, fast delivery, and great packaging! I’ve already ordered another one for my sister. Excellent experience overall.” <strong>— Neha Thakkar</strong></p>
+    </div>
+  </section>
+  </section>
+
+
+  
+
+<section style="background-color: rgb(241, 247, 255);padding: 60px 20px;text-align: center;border-top: 4px solid rgb(235, 241, 253);">
+  <div style="max-width: 800px;margin: 0 auto;">
+    <h2 style="font-size: 28px;margin-bottom: 20px;">Get in Touch</h2>
+    <p style="font-size: 16px;line-height: 26px;margin-bottom: 35px;">Have a question about our shoes or your recent order?  Reach out to us anytime — we’d love to help you step up in style!</p>
+
+    <div style="display: flex;justify-content: center;gap: 30px;font-size: 16px;">
+      <div>
+        📍 <strong>Aura Cases</strong><br>
+        123 Style Street, Mumbai, India
+      </div>
+      <div>
+        📞 <strong>+91 98934 43225</strong><br>
+        ✉️ <a href="support@yourstore.com" style="text-decoration: underline;">support@yourstore.com</a>
+      </div>
+    </div>
+</section>
+
+
+  <footer>
+    <p>&copy; 2025 Aura MNCs. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
